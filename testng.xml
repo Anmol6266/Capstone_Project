@@ -1,0 +1,8 @@
+<!DOCTYPE Suite SYSTEM "https://testng.org/testng-1.0.dtd">
+ <suite name="WordPress Suite">
+   <test name="WordPress Test">
+     <classes>
+          <class name="com.capstone.stepdefinitions.WordPress_test"/>
+     </classes>
+   </test>
+</suite>
